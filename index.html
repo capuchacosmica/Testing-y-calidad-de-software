@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ficha Médica - Sistema de Registro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Formulario de Ingreso - Ficha Médica</h2>
+        
+        <!-- Formulario Principal -->
+        <form id="formFicha">
+            <div class="form-group">
+                <label for="rut">RUT:</label>
+                <input type="text" id="rut" placeholder="12.345.678-K" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="nombres">Nombres:</label>
+                <input type="text" id="nombres" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="apellidos">Apellidos:</label>
+                <input type="text" id="apellidos" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="direccion">Dirección:</label>
+                <input type="text" id="direccion" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="ciudad">Ciudad:</label>
+                <input type="text" id="ciudad" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="telefono">Teléfono:</label>
+                <input type="tel" id="telefono" placeholder="+56912345678" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="fechaNacimiento">Fecha de Nacimiento:</label>
+                <input type="date" id="fechaNacimiento" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="estadoCivil">Estado Civil:</label>
+                <select id="estadoCivil" required>
+                    <option value="">Seleccione...</option>
+                    <option value="Soltero/a">Soltero/a</option>
+                    <option value="Casado/a">Casado/a</option>
+                    <option value="Viudo/a">Viudo/a</option>
+                    <option value="Divorciado/a">Divorciado/a</option>
+                </select>
+            </div>
+            
+            <div class="form-group full-width">
+                <label for="comentarios">Comentarios:</label>
+                <textarea id="comentarios" rows="3"></textarea>
+            </div>
+            
+            <!-- Botones de Acción -->
+            <div class="button-group">
+                <button type="submit" id="btnGuardar">Guardar</button>
+                <button type="button" id="btnLimpiar">Limpiar</button>
+                <button type="button" id="btnCerrar">Cerrar</button>
+            </div>
+        </form>
+
+        <hr>
+
+        <!-- Sección de Búsqueda -->
+        <div class="search-section">
+            <h3>Buscar Ficha por Apellido</h3>
+            <div class="search-box">
+                <input type="text" id="txtBuscarApellido" placeholder="Ingrese apellido a buscar...">
+                <button type="button" id="btnBuscar">Buscar</button>
+            </div>
+            <div id="resultadosBusqueda"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
